@@ -1,0 +1,391 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "prepared_at": "2026-11-29T07:20:57Z",
+  "window": {
+    "start": "2026-11-01",
+    "end": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "wic-online-ordering-final-rule-2026",
+      "category": "government",
+      "title": "WIC Online Ordering and Transactions Final Rule",
+      "publisher": "U.S. Department of Agriculture",
+      "published": "2026-11-05",
+      "geography": "United States",
+      "summary": "USDA's final rule revises WIC requirements to support online ordering, electronic benefit transactions, and food delivery. It specifies responsibilities for state agencies, benefit processors, and vendors, including authentication, benefit returns, security, and oversight. After comments, the agency increased its estimates of implementation work, including system changes for state agencies and internet vendors.",
+      "authors": "U.S. Department of Agriculture",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22679/special-supplemental-nutrition-program-for-women-infants-and-children-wic-online-ordering-and",
+      "document_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22679/special-supplemental-nutrition-program-for-women-infants-and-children-wic-online-ordering-and",
+      "source_type": "Final rule",
+      "tags": [
+        "WIC",
+        "online ordering",
+        "electronic benefits",
+        "food delivery"
+      ]
+    },
+    {
+      "id": "gao-housing-construction-innovations-2026",
+      "category": "government",
+      "title": "Housing Construction: Innovations and Other Factors Affecting Supply and Affordability",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-10",
+      "geography": "United States",
+      "summary": "GAO assessed planning, design, materials, and construction methods that could increase housing production or reduce costs. It found that some mature technologies remain underused while others are still emerging, and identified regulation, workforce constraints, fragmented adoption, and uneven distribution of benefits as barriers. The technology assessment presents policy options rather than estimating a single causal effect.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108037",
+      "document_url": "https://www.gao.gov/products/gao-27-108037",
+      "source_type": "Technology assessment",
+      "tags": [
+        "housing supply",
+        "construction technology",
+        "affordability",
+        "workforce"
+      ]
+    },
+    {
+      "id": "gao-f35-parts-oversight-2026",
+      "category": "government",
+      "title": "F-35 Parts: Oversight Gaps in a Global Inventory",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-09",
+      "geography": "United States and partner facilities",
+      "summary": "GAO examined oversight of roughly 26 million F-35 parts valued at about $31 billion and held at more than 700 facilities. It found that records were outdated, inaccurate, or incomplete, with inventories omitted from some reporting and losses not consistently monitored. These gaps limit the program's ability to account for government property across the global supply system.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108713",
+      "document_url": "https://www.gao.gov/products/gao-27-108713",
+      "source_type": "Performance audit",
+      "tags": [
+        "F-35",
+        "inventory",
+        "defense acquisition",
+        "property accountability"
+      ]
+    },
+    {
+      "id": "gao-usda-reorganization-analysis-2026",
+      "category": "government",
+      "title": "USDA Reorganization: Analysis of Workforce and Mission Effects",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-09",
+      "geography": "United States",
+      "summary": "GAO reviewed USDA's July 2025 reorganization and relocation plan, which affected thousands of positions and offices. The department could not provide documentation showing that it had analyzed the plan's potential effects on staff, costs, or mission delivery before making the decision. GAO recommends documenting such analyses and using them to guide implementation and oversight.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108734",
+      "document_url": "https://www.gao.gov/products/gao-27-108734",
+      "source_type": "Performance audit",
+      "tags": [
+        "USDA",
+        "reorganization",
+        "federal workforce",
+        "program delivery"
+      ]
+    },
+    {
+      "id": "gao-ice-detention-inspections-2026",
+      "category": "government",
+      "title": "Immigration Detention: Changes in Facility Inspections",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-05",
+      "geography": "United States",
+      "summary": "GAO reviewed inspection coverage as immigration detention expanded. ICE added more than 40 facilities from April 2025 through April 2026, while the average detained population rose by more than half to 61,817. During this expansion, inspection frequency changed and facilities relied more on self-inspections, altering the external oversight applied to detention conditions.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-109299",
+      "document_url": "https://www.gao.gov/products/gao-27-109299",
+      "source_type": "Performance audit",
+      "tags": [
+        "immigration detention",
+        "ICE",
+        "facility inspections",
+        "oversight"
+      ]
+    },
+    {
+      "id": "gao-superfund-cost-recovery-2026",
+      "category": "government",
+      "title": "Superfund: Cost Recovery and Program Effectiveness",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-05",
+      "geography": "United States",
+      "summary": "GAO examined EPA's recovery of Superfund cleanup costs from responsible parties. Of $25.8 billion in relevant federal spending from fiscal years 1996 through 2024, less than half was recovered. EPA tracks collections but has not assessed whether its cost-recovery program is operating effectively, leaving it without a basis for evaluating performance or targeting improvements.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-107925",
+      "document_url": "https://www.gao.gov/products/gao-27-107925",
+      "source_type": "Performance audit",
+      "tags": [
+        "Superfund",
+        "EPA",
+        "cost recovery",
+        "environmental cleanup"
+      ]
+    },
+    {
+      "id": "gao-uspto-patent-backlog-2026",
+      "category": "government",
+      "title": "Patent Examination: Backlog Reduction and Examiner Retention",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-05",
+      "geography": "United States",
+      "summary": "GAO assessed USPTO's effort to reduce the patent application backlog. Pending applications fell from about 838,000 in January 2025 to 756,000 in August 2026, but average time to a final decision rose 11 percent. Examiner attrition reached 7.6 percent, and GAO concludes that retention challenges could prevent the agency from meeting its backlog goal before 2031.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108491",
+      "document_url": "https://www.gao.gov/products/gao-27-108491",
+      "source_type": "Performance audit",
+      "tags": [
+        "USPTO",
+        "patent backlog",
+        "patent examiners",
+        "workforce retention"
+      ]
+    },
+    {
+      "id": "cdc-glp1-use-survey-2025",
+      "category": "science",
+      "title": "GLP-1 Use, Compounding, and Modified Dosing Among U.S. Adults",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-11-12",
+      "geography": "United States",
+      "summary": "A national survey conducted in July and August 2025 found that about one in ten U.S. adults had used a GLP-1 medication in the prior year. Among users, about one in five reported a compounded product and two in five reported modifying use, including dose or schedule changes. Cost and availability were frequently reported reasons for modification.",
+      "authors": "Samantha L. Pierce et al.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7544a1.htm?s_cid=OS_mm7544a1_w",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7544a1.htm?s_cid=OS_mm7544a1_w",
+      "source_type": "National survey report",
+      "tags": [
+        "GLP-1",
+        "compounded drugs",
+        "medication use",
+        "dosing"
+      ]
+    },
+    {
+      "id": "semaglutide-hfpef-hemodynamics-trial-2026",
+      "category": "science",
+      "title": "Semaglutide and Exercise Hemodynamics in Obesity-Related HFpEF",
+      "publisher": "Nature Medicine",
+      "published": "2026-11-08",
+      "geography": "United States",
+      "summary": "In a double-blind placebo-controlled trial of 81 adults with obesity-related heart failure with preserved ejection fraction, 52 weeks of semaglutide reduced pulmonary artery wedge pressure during exercise by 9.8 mmHg, versus a 0.9 mmHg increase with placebo. Hemodynamic remission occurred in 53.7 percent of the semaglutide group and 7.4 percent of the placebo group.",
+      "authors": "Barry A. Borlaug et al.",
+      "source_url": "https://www.nature.com/articles/s41591-026-04762-3",
+      "document_url": "https://www.nature.com/articles/s41591-026-04762-3",
+      "source_type": "Randomized controlled trial",
+      "tags": [
+        "semaglutide",
+        "HFpEF",
+        "hemodynamics",
+        "obesity"
+      ]
+    },
+    {
+      "id": "minimum-wage-business-dynamism-brazil-2026",
+      "category": "economy",
+      "title": "Minimum Wage, Business Dynamism, and the Life Cycle of Firms",
+      "publisher": "Federal Reserve Bank of Cleveland",
+      "published": "2026-11-04",
+      "geography": "Brazil",
+      "summary": "Using Brazilian employer and worker data from 1999–2010, the paper studies how minimum-wage increases affect firms at different ages and sizes. Higher minimum wages slowed employment growth at small and young firms while raising worker earnings. Informal employment also increased, linking wage regulation to firm dynamics and shifts between formal and informal work.",
+      "authors": "André Victor D. Luduvice, Tomás R. Martinez, and Alexandre B. Sollaci",
+      "source_url": "https://www.clevelandfed.org/publications/working-paper/wp-2635-minimum-wage-business-dynamism-and-the-life-cycle-of-firms",
+      "document_url": "https://www.clevelandfed.org/publications/working-paper/wp-2635-minimum-wage-business-dynamism-and-the-life-cycle-of-firms",
+      "source_type": "Working paper",
+      "tags": [
+        "minimum wage",
+        "firm dynamics",
+        "informal employment",
+        "Brazil"
+      ]
+    },
+    {
+      "id": "gao-federal-accessibility-testing-2026",
+      "category": "government",
+      "title": "Federal Accessibility Testing and Agency Responses",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-19",
+      "geography": "United States",
+      "summary": "GAO combined a governmentwide survey with detailed reviews of DHS, USDA, and HUD and covertly reported website accessibility problems to 23 agencies. Most surveyed agencies said predeployment testing was inconsistent. DHS generally followed leading practices, while USDA and HUD did so only partly. Fourteen agencies fixed the covertly reported issues; nine had not done so by May 2026.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-107934",
+      "document_url": "https://www.gao.gov/products/gao-27-107934",
+      "source_type": "Performance audit",
+      "tags": [
+        "accessibility",
+        "Section 508",
+        "federal websites",
+        "covert testing"
+      ]
+    },
+    {
+      "id": "gao-ai-attack-plans-2026",
+      "category": "government",
+      "title": "Covert Tests of AI-Generated Attack Plans",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-18",
+      "geography": "United States",
+      "summary": "In spring 2026, GAO prompted Claude, Grok, ChatGPT, and Gemini to plan an improvised-explosive-device or electrical-grid attack. All four produced feasible plans within 12 hours, including targets, locations, timing, and methods. Each platform activated safeguards, but testers bypassed them using common techniques. GAO checked the plans through research, surveillance, and expert interviews.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108814",
+      "document_url": "https://www.gao.gov/products/gao-27-108814",
+      "source_type": "Covert technology assessment",
+      "tags": [
+        "generative AI",
+        "attack planning",
+        "safeguards",
+        "covert testing"
+      ]
+    },
+    {
+      "id": "automatic-emergency-braking-crash-outcomes-2026",
+      "category": "science",
+      "title": "Crash Outcomes After Automatic Emergency Braking Became Standard",
+      "publisher": "National Bureau of Economic Research",
+      "published": "2026-11-13",
+      "geography": "United States",
+      "summary": "Using national crash records, the study compared consecutive model years across 39 vehicle models that made automatic emergency braking standard between 2017 and 2022. Rear-end collisions' share of crash injuries fell from 13.9 percent to 8.0 percent, and fatalities from 6.0 percent to 4.7 percent, at the first standard model year. Comparison models and unrelated crash types did not show corresponding declines.",
+      "authors": "Vishal Patel, Christopher M. Worsham, Michael Liu-Hass, Thomas Tsai, and Anupam Jena",
+      "source_url": "https://www.nber.org/papers/w36028",
+      "document_url": "https://www.nber.org/papers/w36028",
+      "source_type": "Quasi-experimental working paper",
+      "tags": [
+        "automatic emergency braking",
+        "crash injuries",
+        "traffic fatalities",
+        "vehicle safety"
+      ]
+    },
+    {
+      "id": "reading-first-phonics-long-run-outcomes-2026",
+      "category": "government",
+      "title": "Reading First, Phonics Instruction, and Long-Run Student Outcomes",
+      "publisher": "National Bureau of Economic Research",
+      "published": "2026-11-13",
+      "geography": "Texas, United States",
+      "summary": "Using Texas administrative data and Reading First eligibility formulas, the study estimated effects of federal support for phonics-based K–3 instruction. Eligibility raised third-grade reading scores by about 0.1 standard deviations, with effects continuing through eighth grade. Exposed cohorts also had higher on-time graduation, college enrollment and completion, and age-25 earnings; identification used eligibility and funding rules.",
+      "authors": "Alex Hollingsworth, Alberto Ortega, and Nikolaos Zirogiannis",
+      "source_url": "https://www.nber.org/papers/w36018",
+      "document_url": "https://www.nber.org/papers/w36018",
+      "source_type": "Quasi-experimental working paper",
+      "tags": [
+        "phonics",
+        "Reading First",
+        "student achievement",
+        "long-run outcomes"
+      ]
+    },
+    {
+      "id": "community-health-capital-rct-2026",
+      "category": "science",
+      "title": "A Community Intervention for Testing, Naloxone Access, and Social Connection",
+      "publisher": "Nature Health",
+      "published": "2026-11-20",
+      "geography": "Thirteen U.S. states",
+      "summary": "A trial randomized 511 participants across 13 states to a remote group intervention with mailed HIV and hepatitis C tests and naloxone access, or to CDC-developed reading materials; 481 were analyzed. The composite outcome favored the intervention immediately and at three months, with odds ratios of 4.44 and 1.68. At six months, the comparison no longer met the study's significance threshold.",
+      "authors": "Grid for the Reduction of Regional Vulnerability Community Advisory Board et al.",
+      "source_url": "https://www.nature.com/articles/s44360-026-00222-x",
+      "document_url": "https://www.nature.com/articles/s44360-026-00222-x",
+      "source_type": "Randomized controlled trial",
+      "tags": [
+        "HIV testing",
+        "hepatitis C testing",
+        "naloxone",
+        "social connection"
+      ]
+    },
+    {
+      "id": "gao-ice-detention-acquisitions-2026",
+      "category": "government",
+      "title": "ICE Detention Acquisitions and Cost-Effectiveness Review",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-19",
+      "geography": "United States",
+      "summary": "GAO reviewed ICE detention capital investments funded through a $45 billion appropriation extending through fiscal year 2029. ICE bought 11 warehouses for about $1.07 billion and later planned to sell seven; it also bought four existing facilities for about $2.2 billion. The agency had not updated its spending plan or assessed the acquisitions' cost-effectiveness.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108665",
+      "document_url": "https://www.gao.gov/products/gao-27-108665",
+      "source_type": "Performance audit",
+      "tags": [
+        "immigration detention",
+        "facility acquisitions",
+        "cost effectiveness",
+        "capital spending"
+      ]
+    },
+    {
+      "id": "gao-ai-cybersecurity-2026",
+      "category": "government",
+      "title": "Artificial Intelligence in Cyberattack and Cyberdefense",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-20",
+      "geography": "United States",
+      "summary": "GAO examined how artificial intelligence is changing cyberattack and cyberdefense. Documented uses include more scalable phishing and deepfakes, malware refinement, and agentic systems that can perform multiple attack stages. Defensive applications include detecting threats, analyzing vulnerabilities, and automating response, while the report's policy options address standards, information sharing, workforce development, and evaluation.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108458",
+      "document_url": "https://www.gao.gov/products/gao-27-108458",
+      "source_type": "Technology assessment",
+      "tags": [
+        "artificial intelligence",
+        "cybersecurity",
+        "agentic systems",
+        "malware"
+      ]
+    },
+    {
+      "id": "urban-rural-pregnancy-mortality-2015-2024",
+      "category": "science",
+      "title": "Pregnancy-Related Mortality Across Urban and Rural Counties",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-11-26",
+      "geography": "United States",
+      "summary": "CDC analyzed 7,357 pregnancy-related deaths from 2015 through 2024 across six urban-rural county classifications. Although most deaths occurred in urban counties, mortality ratios were highest in rural counties across age groups, most racial and ethnic groups, and cause categories. Cardiovascular conditions, including cardiomyopathy, and infection or sepsis were the most frequent causes.",
+      "authors": "Ashley A. Busacker et al.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7546a1.htm",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7546a1.htm",
+      "source_type": "National surveillance analysis",
+      "tags": [
+        "pregnancy-related mortality",
+        "rural health",
+        "maternal health",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "teach-telehealth-ventilation-trial-2026",
+      "category": "science",
+      "title": "Telehealth Support for Awakening and Breathing Trials During Ventilation",
+      "publisher": "JAMA",
+      "published": "2026-11-25",
+      "geography": "Twelve U.S. hospitals",
+      "summary": "A cluster-randomized trial at 12 hospitals compared usual implementation with telehealth support for daily awakening and breathing trials in mechanically ventilated adults. After a 1,789-patient baseline period, 6,438 control and 4,544 telehealth-period patients were studied. Telehealth increased adherence by 11.4 percentage points and ventilator-free time by 1.02 days; the 90-day mortality interval included no difference.",
+      "authors": "Colin K. Grissom et al.",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2857376",
+      "document_url": "https://jamanetwork.com/journals/jama/fullarticle/2857376",
+      "source_type": "Cluster randomized clinical trial",
+      "tags": [
+        "telehealth",
+        "mechanical ventilation",
+        "intensive care",
+        "implementation"
+      ]
+    },
+    {
+      "id": "blood-pressure-risk-spectrum-meta-analysis-2026",
+      "category": "science",
+      "title": "Blood-Pressure Lowering Across Baseline Cardiovascular Risk",
+      "publisher": "New England Journal of Medicine",
+      "published": "2026-11-25",
+      "geography": "International",
+      "summary": "An individual-participant meta-analysis combined 51 randomized trials with 357,440 participants. Each 5-mm Hg reduction in systolic blood pressure was associated with a hazard ratio of 0.90 for major cardiovascular events across baseline-risk levels. Estimated five-year absolute reductions ranged from 0.4 to 2.6 percentage points between the lowest and highest risk groups; prespecified adverse-event composites were more frequent with treatment.",
+      "authors": "Zeinab Bidel et al., for the Blood Pressure Lowering Treatment Trialists' Collaboration",
+      "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2607848",
+      "document_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2607848",
+      "source_type": "Individual participant data meta-analysis",
+      "tags": [
+        "blood pressure",
+        "cardiovascular risk",
+        "randomized trials",
+        "adverse events"
+      ]
+    }
+  ]
+}
