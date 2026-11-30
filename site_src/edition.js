@@ -1,4 +1,4 @@
-import {PUBLIC_REPO,GitHub,encryptCredential,decryptCredential,newPassphrase,emptyFeedback,validateFeedback} from './feedback-core.js';
+import {PUBLIC_REPO,GitHub,encryptCredential,decryptCredential,newPassphrase,emptyFeedback,validateFeedback} from './feedback-core.js?v=20261130';
 
 const $ = selector => document.querySelector(selector);
 const PRIVATE_REPO = 'barasch/observatory-private';
