@@ -24,6 +24,13 @@
     <nav class="site-links" aria-label="Primary">
       <a href="{{ROOT}}archive/index.html"{{NAV_ARCHIVE}}>Archive</a>
       <button type="button" id="unlock">Unlock</button>
+      <div class="history-nav" id="history-nav" hidden>
+        <button type="button" id="history-toggle" aria-expanded="false" aria-controls="history-menu">History</button>
+        <div class="history-menu" id="history-menu" role="menu" hidden>
+          <button type="button" role="menuitem" data-open-history="bookmarks">Bookmarks</button>
+          <button type="button" role="menuitem" data-open-history="feedback">Feedback</button>
+        </div>
+      </div>
       <button type="button" id="preferences" hidden>Preferences</button>
       <button type="button" id="lock" hidden>Lock</button>
     </nav>
