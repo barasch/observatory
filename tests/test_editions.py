@@ -29,6 +29,16 @@ class EditionTests(unittest.TestCase):
         self.assertIn('Ada Example and Ben Example',rendered)
         value['items'][0]['authors']=' '
         with self.assertRaises(ValueError):validate_edition(value)
+    def test_tiles_render_collapsed_details_separate_expand_control_and_history_metadata(self):
+        rendered=tile(validate_edition(copy.deepcopy(EXAMPLE))['items'][0],'2026-09-17')
+        self.assertIn('<h3>Example report</h3>',rendered)
+        self.assertIn('class="tile-expanded"',rendered)
+        self.assertIn('class="tile-expanded" id="detail-example-report" hidden',rendered)
+        self.assertIn('data-expand aria-expanded="false"',rendered)
+        self.assertNotIn('<h3><button',rendered)
+        self.assertIn('"edition_date": "2026-09-17"',rendered)
+        self.assertIn('"summary":',rendered)
+        self.assertIn('data-bookmark',rendered)
     def test_private_fields_rejected_at_both_levels(self):
         for level in ('edition','item'):
             value=copy.deepcopy(EXAMPLE)
