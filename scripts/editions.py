@@ -155,38 +155,53 @@ def editorial_index(editions):
         ],
     }
 
-def tile(item):
+def tile(item, edition_date=None):
     ident = esc(item['id'])
     preview = ''
     if item.get('preview_url'):
         preview = f'<a class="document-preview" href="{esc(item["document_url"])}" target="_blank" rel="noopener noreferrer" aria-label="Open original document: {esc(item["title"])}"><img src="{esc(item["preview_url"])}" alt="Document preview" loading="lazy" referrerpolicy="no-referrer"></a>'
     # Static text is escaped. Feedback metadata uses a JSON text node, never HTML.
-    metadata_keys = ('id','category','title','authors','publisher','document_url','source_type','tags')
-    meta = json.dumps({k: item[k] for k in metadata_keys if k in item}, ensure_ascii=True).replace('<', '\\u003c')
+    metadata_keys = ('id','category','title','authors','publisher','published','geography','summary',
+                     'source_url','document_url','source_type','tags','detail','revision_of')
+    metadata = {k: item[k] for k in metadata_keys if k in item}
+    if edition_date:
+        metadata['edition_date'] = edition_date
+    meta = json.dumps(metadata, ensure_ascii=True).replace('<', '\\u003c')
     detail = f'<p>{esc(item["detail"])}</p>' if item.get('detail') else ''
     authors = f'<p class="tile-authors">{esc(item["authors"])}</p>' if item.get('authors') else ''
     if item.get('revision_of'):
         rev = item['revision_of']
         detail += f'<p>Revision of <a href="https://barasch.github.io/observatory/editions/{esc(rev["edition_date"])}/#item-{esc(rev["item_id"])}">earlier publication</a>: {esc(rev["changes"])}</p>'
-    return f'''<article class="source-tile" id="item-{ident}" data-tile="{ident}" data-category="{esc(item['category'])}">
+    return f'''<article class="source-tile" id="item-{ident}" data-tile="{ident}" data-category="{esc(item['category'])}" data-swipe-action="">
       <script type="application/json" class="item-metadata">{meta}</script>
-      {preview}
       <div class="tile-body">
         <p class="tile-meta">{esc(item['publisher'])} <span>· {esc(item['published'])}</span></p>
-        <h3><button class="tile-toggle" type="button" aria-expanded="false" aria-controls="detail-{ident}">{esc(item['title'])}</button></h3>
-        {authors}
-        <p class="tile-summary">{esc(item['summary'])}</p>
-        <p class="tile-labels">{esc(item['geography'])} <span>· {esc(item['source_type'])}</span></p>
-        <div class="tile-detail" id="detail-{ident}" hidden>{detail}
+        <h3>{esc(item['title'])}</h3>
+        <div class="tile-expanded" id="detail-{ident}" hidden>
+          {preview}
+          {authors}
+          <p class="tile-summary">{esc(item['summary'])}</p>
+          <p class="tile-labels">{esc(item['geography'])} <span>· {esc(item['source_type'])}</span></p>
+          <div class="tile-detail">{detail}
           <p class="source-links"><a href="{esc(item['document_url'])}" target="_blank" rel="noopener noreferrer">Original document ↗</a><a href="{esc(item['source_url'])}" target="_blank" rel="noopener noreferrer">Publisher’s page ↗</a></p>
+          </div>
         </div>
       </div>
-      <div class="feedback-controls" hidden>
-        <button type="button" data-vote="up" aria-pressed="false" aria-label="More like this" title="More like this">👍</button>
-        <button type="button" data-vote="down" aria-pressed="false" aria-label="Fewer like this" title="Fewer like this">👎</button>
-        <button type="button" data-dismiss aria-pressed="false">Dismiss</button>
-        <button type="button" data-why hidden>Why?</button>
-        <form class="reason-form" hidden><label>Optional explanation<textarea maxlength="2000" rows="2"></textarea></label><button type="submit">Save explanation</button><button type="button" data-cancel-reason>Cancel</button></form>
+      <div class="tile-controls">
+        <button type="button" class="tile-toggle" data-expand aria-expanded="false" aria-controls="detail-{ident}" aria-label="Expand details">+</button>
+        <span class="private-controls" hidden>
+          <button type="button" data-bookmark aria-pressed="false" aria-label="Bookmark for later and dismiss">Bookmark</button>
+          <button type="button" data-feedback aria-pressed="false">Feedback</button>
+          <button type="button" data-dismiss aria-pressed="false">Dismiss</button>
+        </span>
+        <form class="feedback-editor" hidden>
+          <fieldset><legend>Feedback</legend>
+            <button type="button" data-feedback-choice="up" aria-pressed="false">More like this</button>
+            <button type="button" data-feedback-choice="down" aria-pressed="false">Fewer like this</button>
+          </fieldset>
+          <label>Optional explanation<textarea maxlength="2000" rows="2"></textarea></label>
+          <button type="submit">Save</button><button type="button" data-delete-feedback>Delete feedback</button><button type="button" data-cancel-feedback>Cancel</button>
+        </form>
       </div>
     </article>'''
 
@@ -206,11 +221,15 @@ def render(edition):
     sections = []
     for key, label in CATEGORIES.items():
         items = [item for item in (edition or {}).get('items', []) if item['category'] == key]
-        sections.append(f'<section class="topic-section" data-topic="{key}" aria-labelledby="heading-{key}"><header class="topic-header"><h2 id="heading-{key}">{esc(label)}</h2><span class="topic-count">{len(items)}</span></header><div class="tile-grid">{"".join(map(tile, items))}</div><p class="category-empty"{ " hidden" if items else ""}>No selections in this edition.</p></section>')
-    return f'''<div data-edition><header class="edition-heading"><h1>Observatory</h1>{intro}</header>
-    <p id="feedback-status" role="status" aria-live="polite" hidden></p>
-    {''.join(sections)}
-    <details id="dismissed-section" hidden><summary>Dismissed <span id="dismissed-count">0</span></summary><div class="tile-grid" id="dismissed-tiles"></div></details></div>'''
+        sections.append(f'<section class="topic-section" data-topic="{key}" aria-labelledby="heading-{key}"><header class="topic-header"><h2 id="heading-{key}">{esc(label)}</h2><span class="topic-count">{len(items)}</span></header><div class="tile-grid">{"".join(tile(item, edition["date"]) for item in items)}</div><p class="category-empty"{ " hidden" if items else ""}>No selections in this edition.</p></section>')
+    return f'''<div data-edition><p id="feedback-status" role="status" aria-live="polite" hidden></p>
+    <div data-edition-view><header class="edition-heading"><h1>Observatory</h1>{intro}</header>
+      {''.join(sections)}
+      <details id="dismissed-section" hidden><summary>Dismissed <span id="dismissed-count">0</span></summary><div class="tile-grid" id="dismissed-tiles"></div></details>
+    </div>
+    <section class="history-view" data-history-view="bookmarks" hidden><header class="edition-heading"><button type="button" class="text-button" data-show-edition>← Edition</button><h1>Bookmarks</h1></header><div class="tile-grid" data-history-list="bookmarks"></div><p class="history-empty">No bookmarks.</p></section>
+    <section class="history-view" data-history-view="feedback" hidden><header class="edition-heading"><button type="button" class="text-button" data-show-edition>← Edition</button><h1>Feedback</h1></header><div class="tile-grid" data-history-list="feedback"></div><p class="history-empty">No current feedback.</p></section>
+    </div>'''
 
 def overwrite_site(site, page):
     editions = load_editions()

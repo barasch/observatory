@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {webcrypto} from 'node:crypto';
 if (!globalThis.crypto) globalThis.crypto=webcrypto;
-import {encryptCredential,decryptCredential,patchFeedback,emptyFeedback,preferenceEvidence,GitHub,encode} from '../site_src/feedback-core.js';
+import {encryptCredential,decryptCredential,patchFeedback,emptyFeedback,validateFeedback,preferenceEvidence,GitHub,encode} from '../site_src/feedback-core.js';
 
 test('encrypted credential unlocks on another device, rejects wrong passphrase and altered repository',async()=>{
   const token='test-token-never-publish-plaintext';
@@ -24,6 +24,39 @@ test('dismissal is neutral, votes reverse, and dismissing a voted item does not 
   assert.equal(preferenceEvidence(state)[0].vote,'down');
   state=patchFeedback(state,'test-item',{vote:null},{});
   assert.deepEqual(preferenceEvidence(state),[]);
+});
+
+test('schema-1 feedback migrates in memory without losing votes, explanations or dismissals',()=>{
+  const migrated=validateFeedback({schema_version:1,items:{'old-item':{
+    vote:'up',dismissed:true,explanation:'Keep this',updated_at:'2026-10-01T00:00:00Z',metadata:{title:'Old item'}
+  }}});
+  assert.equal(migrated.schema_version,2);
+  assert.deepEqual(migrated.items['old-item'],{
+    vote:'up',explanation:'Keep this',feedback_updated_at:'2026-10-01T00:00:00Z',
+    bookmarked:false,bookmarked_at:null,dismissed:true,dismissed_at:'2026-10-01T00:00:00Z',metadata:{title:'Old item'}
+  });
+});
+
+test('bookmarking and dismissing are atomic but remain independent reversible states',()=>{
+  let state=patchFeedback(emptyFeedback(),'read-later',{bookmarked:true,dismissed:true},{title:'Read later'},'2026-11-30T12:00:00Z');
+  assert.equal(state.items['read-later'].bookmarked,true);
+  assert.equal(state.items['read-later'].dismissed,true);
+  assert.deepEqual(preferenceEvidence(state),[]);
+  state=patchFeedback(state,'read-later',{bookmarked:false},{},'2026-11-30T12:01:00Z');
+  assert.equal(state.items['read-later'].bookmarked,false);
+  assert.equal(state.items['read-later'].dismissed,true);
+  state=patchFeedback(state,'read-later',{dismissed:false},{},'2026-11-30T12:02:00Z');
+  assert.equal(state.items['read-later'],undefined);
+});
+
+test('deleting feedback preserves an unrelated bookmark and removes a fully neutral record',()=>{
+  let state=patchFeedback(emptyFeedback(),'saved',{bookmarked:true,dismissed:true},{title:'Saved'});
+  state=patchFeedback(state,'saved',{vote:'down',explanation:'Wrong scope'},{});
+  state=patchFeedback(state,'saved',{vote:null,explanation:''},{});
+  assert.equal(state.items.saved.bookmarked,true);
+  assert.equal(state.items.saved.dismissed,true);
+  state=patchFeedback(state,'saved',{bookmarked:false,dismissed:false},{});
+  assert.equal(state.items.saved,undefined);
 });
 
 test('private-store guard refuses public repositories before reading or writing feedback',async()=>{
