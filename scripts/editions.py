@@ -188,11 +188,11 @@ def tile(item, edition_date=None):
         </div>
       </div>
       <div class="tile-controls">
-        <button type="button" class="tile-toggle" data-expand aria-expanded="false" aria-controls="detail-{ident}" aria-label="Expand details">+</button>
+        <button type="button" class="tile-toggle tile-icon-button" data-expand aria-expanded="false" aria-controls="detail-{ident}" aria-label="Expand details" title="Expand details">+</button>
         <span class="private-controls" hidden>
-          <button type="button" data-bookmark aria-pressed="false" aria-label="Bookmark for later and dismiss">Bookmark</button>
-          <button type="button" data-feedback aria-pressed="false">Feedback</button>
-          <button type="button" data-dismiss aria-pressed="false">Dismiss</button>
+          <button type="button" class="tile-icon-button" data-bookmark aria-pressed="false" aria-label="Bookmark for later and dismiss" title="Bookmark for later and dismiss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v16l-5.5-3.7-5.5 3.7z"/></svg></button>
+          <button type="button" class="tile-icon-button" data-feedback aria-pressed="false" aria-label="Give feedback" title="Give feedback"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5h15v11h-9l-5 3.5V16h-1z"/></svg></button>
+          <button type="button" class="tile-icon-button" data-dismiss aria-pressed="false" aria-label="Dismiss" title="Dismiss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         </span>
         <form class="feedback-editor" hidden>
           <fieldset><legend>Feedback</legend>

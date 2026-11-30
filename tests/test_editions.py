@@ -39,6 +39,9 @@ class EditionTests(unittest.TestCase):
         self.assertIn('"edition_date": "2026-09-17"',rendered)
         self.assertIn('"summary":',rendered)
         self.assertIn('data-bookmark',rendered)
+        self.assertEqual(rendered.count('class="tile-icon-button"'),3)
+        self.assertIn('class="tile-toggle tile-icon-button"',rendered)
+        self.assertIn('aria-label="Give feedback"',rendered)
     def test_private_fields_rejected_at_both_levels(self):
         for level in ('edition','item'):
             value=copy.deepcopy(EXAMPLE)
