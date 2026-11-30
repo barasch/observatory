@@ -31,6 +31,7 @@ function setExpanded(tile,expanded) {
   toggle.textContent=expanded?'−':'+';
   toggle.setAttribute('aria-expanded',String(expanded));
   toggle.setAttribute('aria-label',expanded?'Collapse details':'Expand details');
+  toggle.title=expanded?'Collapse details':'Expand details';
 }
 
 async function saveRecord(id,patch,metadata,success='Saved privately.') {
@@ -225,10 +226,10 @@ function redraw() {
     const state=session?stateFor(tile.dataset.tile):null;
     const controls=tile.querySelector('.private-controls');if(controls)controls.hidden=!session;
     const bookmark=tile.querySelector('[data-bookmark]');
-    if(bookmark){bookmark.setAttribute('aria-pressed',String(Boolean(state?.bookmarked)));bookmark.textContent=state?.bookmarked?'Bookmarked':'Bookmark';bookmark.setAttribute('aria-label',state?.bookmarked?'Remove bookmark':'Bookmark for later and dismiss');}
-    const feedbackButton=tile.querySelector('[data-feedback]');if(feedbackButton)feedbackButton.setAttribute('aria-pressed',String(Boolean(state?.vote)));
+    if(bookmark){const label=state?.bookmarked?'Remove bookmark':'Bookmark for later and dismiss';bookmark.setAttribute('aria-pressed',String(Boolean(state?.bookmarked)));bookmark.setAttribute('aria-label',label);bookmark.title=label;}
+    const feedbackButton=tile.querySelector('[data-feedback]');if(feedbackButton){const label=state?.vote?'Edit feedback':'Give feedback';feedbackButton.setAttribute('aria-pressed',String(Boolean(state?.vote)));feedbackButton.setAttribute('aria-label',label);feedbackButton.title=label;}
     const dismiss=tile.querySelector('[data-dismiss]');
-    if(dismiss){dismiss.setAttribute('aria-pressed',String(Boolean(state?.dismissed)));dismiss.textContent=state?.dismissed?'Restore':'Dismiss';}
+    if(dismiss){const label=state?.dismissed?'Restore':'Dismiss';dismiss.setAttribute('aria-pressed',String(Boolean(state?.dismissed)));dismiss.setAttribute('aria-label',label);dismiss.title=label;}
     if(!session)tile.querySelector('.feedback-editor').hidden=true;
     const destination=state?.dismissed?$('#dismissed-tiles'):homes.get(tile.dataset.tile);if(destination)destination.append(tile);
   }
