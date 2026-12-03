@@ -1,6 +1,6 @@
 body{padding:0 12.5%;width:auto;max-width:1600px;margin:0 auto}
 .site-header,.site-footer{width:100%}
-.site-header{position:sticky;z-index:40;top:0;border-bottom:1px solid var(--rule);padding:24px 0;background:var(--paper)}
+.site-header{position:sticky;z-index:40;top:0;background:var(--paper)}
 .site-wordmark img{width:24px;height:24px}
 .site-wordmark span{font-size:15px;letter-spacing:.08em;text-transform:uppercase}
 .site-links{gap:22px;align-items:center;flex-wrap:wrap}
@@ -79,9 +79,9 @@ dialog input{display:block;width:100%;margin:7px 0}
 dialog .checkbox-label{display:flex;align-items:center;gap:10px}
 dialog input[type=checkbox]{width:auto;margin:0}
 dialog .text-button{border:0;margin-top:18px;padding:0}
-.site-footer{margin-top:70px;padding:24px 0 36px;border-top:1px solid var(--rule)}
+.site-footer{margin-top:70px;padding:1rem 0 36px}
 .site-footer p{font-size:14px;color:var(--muted);max-width:720px;line-height:1.5}
 [hidden]{display:none!important}
 @media(max-width:1000px){body{padding:0 8%}}
-@media(max-width:700px){body{padding:0 6%}.tile-grid{grid-template-columns:1fr}.site-header{gap:18px;align-items:flex-start}.site-links{gap:14px;justify-content:flex-end}.site-wordmark{gap:8px}.site-wordmark span{display:none}.edition-heading{margin:36px 0}.edition-heading h1{font-size:40px}.topic-header h2{font-size:25px}.source-tile{padding:21px}.tile-summary{font-size:19px}.site-footer{margin-top:42px}.history-menu{right:auto;left:0}.unlocked .source-tile:not(.history-tile)>.tile-body{padding:50px 56px 0 0}.source-tile:not(.history-tile):has(.feedback-editor:not([hidden]))>.tile-body{padding:0}}
+@media(max-width:700px){body{padding:0 6%}.tile-grid{grid-template-columns:1fr}.site-header{gap:13px;align-items:center}.site-links{gap:14px;justify-content:flex-end}.site-wordmark{gap:8px}.site-wordmark span{display:none}.edition-heading{margin:36px 0}.edition-heading h1{font-size:40px}.topic-header h2{font-size:25px}.source-tile{padding:21px}.tile-summary{font-size:19px}.site-footer{margin-top:42px}.history-menu{right:auto;left:0}.unlocked .source-tile:not(.history-tile)>.tile-body{padding:50px 56px 0 0}.source-tile:not(.history-tile):has(.feedback-editor:not([hidden]))>.tile-body{padding:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.source-tile{transition:none}}
