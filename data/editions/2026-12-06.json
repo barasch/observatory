@@ -1,0 +1,372 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-06",
+  "prepared_at": "2026-12-06T07:20:32Z",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-06"
+  },
+  "items": [
+    {
+      "id": "bea-county-gdp-income-2025",
+      "category": "economy",
+      "title": "County GDP and Personal Income, 2025",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "published": "2026-12-02",
+      "geography": "United States",
+      "summary": "BEA’s 2025 county estimates show real gross domestic product rising in 2,131 counties, falling in 947, and remaining unchanged in 37. Personal income rose in 3,087 counties and fell in 28. Real GDP ranged from $873.6 billion in New York County to $14.4 million in Issaquena County; percentage changes were widest among small county economies.",
+      "authors": "U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "document_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "source_type": "Statistical release",
+      "tags": [
+        "county GDP",
+        "personal income",
+        "regional economy"
+      ]
+    },
+    {
+      "id": "dea-telemedicine-special-registration-2026",
+      "category": "government",
+      "title": "Special Registrations for Controlled-Substance Telemedicine",
+      "publisher": "U.S. Drug Enforcement Administration",
+      "published": "2026-12-02",
+      "geography": "United States",
+      "summary": "DEA’s final rule creates special registrations for clinicians prescribing controlled substances through telemedicine and limited registrations for states. Initial prescriptions under the special-registration pathway generally require audio-video encounters, and the prescriber must be physically present in the United States. Separate rules govern some buprenorphine prescribing, including a six-month audio-only pathway before an in-person or qualifying telemedicine encounter.",
+      "authors": "U.S. Drug Enforcement Administration",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "document_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "source_type": "Final rule",
+      "tags": [
+        "telemedicine",
+        "controlled substances",
+        "special registration",
+        "buprenorphine"
+      ]
+    },
+    {
+      "id": "gao-immigration-detention-medical-care-2026",
+      "category": "government",
+      "title": "Medical Care in Immigration Detention",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-03",
+      "geography": "United States",
+      "summary": "GAO examined medical-care standards and oversight in immigration detention. It found that ICE was moving facilities among differing standards without assessing effects on care, faced a population with more complex needs, and had a yearlong lapse in reimbursing off-site providers in fiscal 2026. ICE also lacked a system to analyze off-site referral delays, while some quality mechanisms covered only part of the detention network.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108039",
+      "document_url": "https://www.gao.gov/products/gao-27-108039",
+      "source_type": "Performance audit",
+      "tags": [
+        "immigration detention",
+        "medical care",
+        "ICE",
+        "oversight"
+      ]
+    },
+    {
+      "id": "gao-cfpb-priorities-workforce-2026",
+      "category": "government",
+      "title": "Changes to CFPB Priorities and Workforce",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-01",
+      "geography": "United States",
+      "summary": "GAO reviewed changes at the Consumer Financial Protection Bureau in 2025–2026. CFPB closed 83 percent of ongoing examinations and dismissed or withdrew 57 percent of enforcement cases as inconsistent with new priorities. Staff fell by 679, nearly 40 percent, from January 2025 through July 2026; a pending reduction plan would remove another 1,152 full-time-equivalent positions, or 67 percent.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108672",
+      "document_url": "https://www.gao.gov/products/gao-27-108672",
+      "source_type": "Performance audit",
+      "tags": [
+        "CFPB",
+        "consumer finance",
+        "enforcement",
+        "federal workforce"
+      ]
+    },
+    {
+      "id": "gao-ies-workforce-planning-2026",
+      "category": "government",
+      "title": "Staff Reductions at the Institute of Education Sciences",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-01",
+      "geography": "United States",
+      "summary": "GAO found that the Department of Education reduced Institute of Education Sciences staffing from 192 to 22 in 2025 and terminated more than 100 contracts without consulting the institute’s acting director. IES later rehired staff and advertised additional positions after identifying lost skills. GAO found no documented basis for the 20-person staffing level and no strategic vision or workforce plan tied to statutory research and statistics duties.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-109041",
+      "document_url": "https://www.gao.gov/products/gao-27-109041",
+      "source_type": "Performance audit",
+      "tags": [
+        "education research",
+        "federal statistics",
+        "workforce planning",
+        "IES"
+      ]
+    },
+    {
+      "id": "gao-tricare-provider-directories-2026",
+      "category": "government",
+      "title": "Accuracy of TRICARE Provider Directories",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-11-30",
+      "geography": "United States",
+      "summary": "GAO made covert calls to a generalizable sample of providers listed in TRICARE’s East and West directories. It estimated that beneficiaries could schedule a new-patient appointment with fewer than 35 percent of listed providers in either region. Provider names, phone numbers, addresses, or specialties were inaccurate in an estimated 57 percent of East listings and 75 percent of West listings, problems contractor self-reporting had not detected.",
+      "authors": "U.S. Government Accountability Office",
+      "source_url": "https://www.gao.gov/products/gao-27-108194",
+      "document_url": "https://www.gao.gov/products/gao-27-108194",
+      "source_type": "Performance audit",
+      "tags": [
+        "TRICARE",
+        "provider directories",
+        "health care access",
+        "military families"
+      ]
+    },
+    {
+      "id": "sec-mashinsky-final-judgment-2026",
+      "category": "law",
+      "title": "Final Judgment Against Former Celsius CEO Alex Mashinsky",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "published": "2026-12-04",
+      "geography": "United States",
+      "summary": "A federal court entered final judgment against former Celsius chief executive Alex Mashinsky in the SEC’s civil case concerning unregistered securities and alleged misstatements about Celsius’s business and customer assets. The judgment permanently enjoins specified securities-law violations and bars him for ten years from public-company leadership and most securities transactions. In the parallel criminal case, he received 12 years in prison and $48 million in forfeiture.",
+      "authors": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
+      "document_url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
+      "source_type": "Final judgment notice",
+      "tags": [
+        "Celsius",
+        "securities enforcement",
+        "crypto assets",
+        "final judgment"
+      ]
+    },
+    {
+      "id": "cdc-maine-hiv-hcv-outbreak-2026",
+      "category": "science",
+      "title": "HIV and Hepatitis C Outbreak in Penobscot County",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-12-03",
+      "geography": "Penobscot County, Maine",
+      "summary": "CDC identified 49 outbreak-associated new HIV diagnoses from October 2023 through October 2, 2026. Among the cases, 92 percent reported injection drug use, 90 percent had experienced homelessness, and 92 percent had current or previously cleared hepatitis C infection; 31 of 39 people tested for hepatitis C RNA had current infection. Interviews also identified gaps in screening, treatment access, stable housing, and timely laboratory results.",
+      "authors": "N. Su, M. R. Killion, K. C. McNabb et al.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a1.htm?s_cid=OS_mm7547a1_w",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a1.htm?s_cid=OS_mm7547a1_w",
+      "source_type": "Outbreak investigation",
+      "tags": [
+        "HIV",
+        "hepatitis C",
+        "injection drug use",
+        "Maine"
+      ]
+    },
+    {
+      "id": "cdc-california-creek-ecoli-2025",
+      "category": "science",
+      "title": "E. coli Outbreak Linked to Untreated Creek Water",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-12-03",
+      "geography": "Butte County, California",
+      "summary": "Five children developed Shiga toxin–producing E. coli O157:H7 infections after swimming in an untreated California creek in June–July 2025. Four were hospitalized and three developed hemolytic-uremic syndrome. Investigators recovered the outbreak strain from water and sediment at multiple swimming sites and detected avian, human, and ruminant fecal markers. No additional outbreak-associated cases were reported after officials closed the creek to swimming.",
+      "authors": "D. Holcomb, S. Miko, A. Wais et al.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a2.htm?s_cid=OS_mm7547a2_w",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a2.htm?s_cid=OS_mm7547a2_w",
+      "source_type": "Outbreak investigation",
+      "tags": [
+        "E. coli",
+        "recreational water",
+        "outbreak",
+        "California"
+      ]
+    },
+    {
+      "id": "cdc-fentanyl-form-concentration-trends-2026",
+      "category": "science",
+      "title": "Fentanyl Form and Concentration Trends, 2023–2026",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-12-03",
+      "geography": "United States",
+      "summary": "CDC combined overdose-death scene data with laboratory results from patients in substance-use treatment. In the West, the share of fentanyl-involved deaths with powder evidence rose 73.6 percent and counterfeit-pill evidence fell 72.4 percent from early 2023 through late 2025. Urine fentanyl concentrations in the region fell through 2024’s third quarter, then rose 268.4 percent by 2026’s third quarter; other regions showed declines.",
+      "authors": "L. J. Tanz, P. Whitley, S. R. Larkin et al.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a3.htm?s_cid=OS_mm7547a3_w",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a3.htm?s_cid=OS_mm7547a3_w",
+      "source_type": "Surveillance analysis",
+      "tags": [
+        "fentanyl",
+        "overdose",
+        "drug supply",
+        "toxicology"
+      ]
+    },
+    {
+      "id": "source-sensitive-llm-calibration-2026",
+      "category": "science",
+      "title": "Source-Sensitive Calibration in Large Language Models",
+      "publisher": "arXiv",
+      "published": "2026-12-01",
+      "geography": "Turkey and English-language model evaluations",
+      "summary": "Karakaş and Şimşek held message content constant while varying source reliability in Turkish human experiments and Turkish and English model tests. Turkish participants were substantially more willing to act on information attributed to high-trust sources. Language models adjusted less: Turkish models showed smaller source effects and no reliable evidential-suffix effect, while English models showed small source and “apparently” effects without a robust interaction.",
+      "authors": "Sercan Karakaş and Yusuf Şimşek",
+      "source_url": "https://arxiv.org/abs/2612.02065v1",
+      "document_url": "https://arxiv.org/abs/2612.02065v1",
+      "source_type": "Conference paper",
+      "tags": [
+        "large language models",
+        "source reliability",
+        "calibration",
+        "evidentiality"
+      ]
+    },
+    {
+      "id": "doj-gti-serial-acquisitions-settlement-2026",
+      "category": "law",
+      "title": "Antitrust Settlement Over Serial Construction-Products Acquisitions",
+      "publisher": "U.S. Department of Justice",
+      "published": "2026-12-01",
+      "geography": "United States",
+      "summary": "The Justice Department sued General Technologies over acquisitions of two rivals in encapsulated anchors and anchorages used in concrete construction. The complaint alleges the unreported transactions left GTI controlling nearly the entire U.S. markets. The proposed settlement bars withholding, tying, and retaliation; requires GTI to disclaim acquired patent and trade-secret rights; and appoints a compliance monitor for five years, subject to court approval.",
+      "authors": "U.S. Department of Justice Antitrust Division",
+      "source_url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+      "document_url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+      "source_type": "Antitrust complaint and proposed settlement",
+      "tags": [
+        "antitrust",
+        "serial acquisitions",
+        "construction",
+        "monopoly"
+      ]
+    },
+    {
+      "id": "ftc-cintas-unifirst-merger-challenge-2026",
+      "category": "law",
+      "title": "Challenge to Cintas’s Proposed Acquisition of UniFirst",
+      "publisher": "Federal Trade Commission",
+      "published": "2026-12-03",
+      "geography": "United States",
+      "summary": "The FTC, seven states, and the District of Columbia sued to block Cintas’s proposed $5.5 billion acquisition of UniFirst. Their complaint alleges that combining two of the three largest uniform-rental and commercial-laundry providers would reduce national-scale suppliers from three to two, eliminate close head-to-head competition, and raise prices. The case was filed in federal court in Massachusetts after a 2–0 Commission vote.",
+      "authors": "Federal Trade Commission",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "document_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "source_type": "Merger challenge",
+      "tags": [
+        "merger review",
+        "uniform rental",
+        "commercial laundry",
+        "competition"
+      ]
+    },
+    {
+      "id": "ftc-spray-foam-genie-settlement-2026",
+      "category": "law",
+      "title": "Spray Foam Genie Franchise-Rule Settlement",
+      "publisher": "Federal Trade Commission",
+      "published": "2026-12-03",
+      "geography": "United States",
+      "summary": "The FTC alleged that Spray Foam Genie used unsupported earnings representations, mischaracterized the franchise whose results underlay its disclosures, omitted sales-management information, and required prohibited waivers. The proposed order lets franchisees rescind without penalty, requires $125,000 in redress, and suspends the remainder of a $13.7 million judgment based on inability to pay. It takes effect if approved by the federal court in Michigan.",
+      "authors": "Federal Trade Commission",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+      "document_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+      "source_type": "Consumer-protection complaint and proposed order",
+      "tags": [
+        "franchises",
+        "earnings claims",
+        "rescission",
+        "consumer protection"
+      ]
+    },
+    {
+      "id": "urban-eviction-voucher-linkage-2026",
+      "category": "government",
+      "title": "Linking Eviction Filings to Housing Voucher Records",
+      "publisher": "Urban Institute",
+      "published": "2026-12-04",
+      "geography": "Indiana and Virginia",
+      "summary": "Researchers linked 2017–May 2023 eviction filings in Indiana and Virginia to federal housing-voucher records. Street addresses produced stronger matches than ZIP codes, while household-member names recovered additional links. Before 2020, annual filing rates during voucher assistance were about 2.0 percent in Virginia and 2.2–3.1 percent in Indiana. The study also found substantial filings before voucher admission or after program exit, making timing essential to measurement.",
+      "authors": "Mark Treskon, Katie Fallon, Jessica Kelly, and Sam Lieberman",
+      "source_url": "https://www.urban.org/research/publication/eviction-and-housing-choice-vouchers",
+      "document_url": "https://www.urban.org/research/publication/eviction-and-housing-choice-vouchers",
+      "source_type": "Record-linkage study",
+      "tags": [
+        "eviction",
+        "housing vouchers",
+        "administrative data",
+        "record linkage"
+      ]
+    },
+    {
+      "id": "urban-gains-apprenticeship-payments-2026",
+      "category": "economy",
+      "title": "Value and Cost of Proposed Apprenticeship Payments",
+      "publisher": "Urban Institute",
+      "published": "2026-12-04",
+      "geography": "United States",
+      "summary": "Applying proposed GAINS Act payment rules to federal apprenticeship data, the brief estimates an average expected value of $3,884 when an apprentice is hired; completion payments were worth less than half their nominal amount on average. Applied retrospectively, eligible payments would have exceeded $530 million in 2025, above the bill’s $420 million authorization, with most payments tied to 180-day retention rather than completion.",
+      "authors": "Daniel Kuehn",
+      "source_url": "https://www.urban.org/research/publication/how-much-are-gains-act-payments-worth-apprenticeship-sponsors",
+      "document_url": "https://www.urban.org/research/publication/how-much-are-gains-act-payments-worth-apprenticeship-sponsors",
+      "source_type": "Policy analysis",
+      "tags": [
+        "apprenticeship",
+        "pay for performance",
+        "present value",
+        "GAINS Act"
+      ]
+    },
+    {
+      "id": "nature-global-clinical-trial-participation-2026",
+      "category": "science",
+      "title": "Global Inequalities in Clinical-Trial Participation",
+      "publisher": "Nature",
+      "published": "2026-12-02",
+      "geography": "Global",
+      "summary": "The study linked 185.6 million participants in 78,117 randomized trials across 16 disease categories from 2000–2024 to national disease burdens. Country-level factors accounted for 88.9 percent of variation in participation, while disease and time effects contributed much less. Participation remained concentrated in a small group of Global North countries across diseases, and removing whole disease categories had little effect on the measured inequality.",
+      "authors": "Wen Lou et al.",
+      "source_url": "https://www.nature.com/articles/s41586-026-11334-5",
+      "document_url": "https://www.nature.com/articles/s41586-026-11334-5",
+      "source_type": "Research article",
+      "tags": [
+        "clinical trials",
+        "global health",
+        "research capacity",
+        "participation"
+      ]
+    },
+    {
+      "id": "fpi-new-york-federal-health-nutrition-cuts-2026",
+      "category": "government",
+      "title": "Projected Effects of Federal Health and Nutrition Cuts on New York",
+      "publisher": "Fiscal Policy Institute",
+      "published": "2026-12-03",
+      "geography": "New York",
+      "summary": "The institute applies enacted federal health and nutrition provisions to New York’s fiscal outlook. It projects $13.184 billion in net annual health-funding reductions in fiscal 2028, including Medicaid work requirements and Essential Plan changes, plus as much as $2 billion in annual Supplemental Nutrition Assistance Program costs shifted to state and local governments. Its economic model estimates 215,000 direct and indirect job losses from a $10 billion health-funding reduction.",
+      "authors": "Fiscal Policy Institute",
+      "source_url": "https://fiscalpolicy.org/policy-and-research/federal-cuts-to-healthcare-and-nutrition-assistance-fy2028-impact",
+      "document_url": "https://fiscalpolicy.org/policy-and-research/federal-cuts-to-healthcare-and-nutrition-assistance-fy2028-impact",
+      "source_type": "Fiscal policy analysis",
+      "tags": [
+        "New York",
+        "Medicaid",
+        "SNAP",
+        "federal funding"
+      ]
+    },
+    {
+      "id": "nyc-cash-balance-projection-december-2026",
+      "category": "economy",
+      "title": "New York City Cash Balance Projection, December 2026",
+      "publisher": "New York City Comptroller",
+      "published": "2026-12-04",
+      "geography": "New York City",
+      "summary": "The Comptroller reports that New York City began fiscal 2027 with $16.171 billion in cash, up from $12.229 billion a year earlier, partly because a $3.713 billion retiree-health payment was delayed. First-quarter revenue was $39.412 billion against $39.661 billion in spending. Tax collections rose 16.6 percent year over year, and the city entered December with $10.588 billion, $7.587 billion above the prior year.",
+      "authors": "New York City Comptroller’s Office",
+      "source_url": "https://comptroller.nyc.gov/reports/new-york-city-cash-balance-projection-december-2026",
+      "document_url": "https://comptroller.nyc.gov/reports/new-york-city-cash-balance-projection-december-2026",
+      "source_type": "Fiscal projection",
+      "tags": [
+        "New York City",
+        "cash balance",
+        "tax revenue",
+        "fiscal 2027"
+      ]
+    }
+  ]
+}
+
