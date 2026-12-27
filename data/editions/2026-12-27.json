@@ -1,0 +1,336 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-27",
+  "prepared_at": "2026-12-27T07:19:13.711709+00:00",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-27"
+  },
+  "items": [
+    {
+      "id": "bea-personal-income-outlays-nov-2026",
+      "category": "economy",
+      "title": "U.S. consumer spending rose 0.3% after inflation in November",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "published": "2026-12-23",
+      "geography": "United States",
+      "authors": "U.S. Bureau of Economic Analysis",
+      "summary": "The Bureau of Economic Analysis measured November changes in U.S. household income, spending, and prices. Personal income rose 0.3% from October, and consumer spending rose 0.4% in current dollars and 0.3% after inflation. Services accounted for $70.4 billion of the $89.2 billion rise in nominal spending. The personal consumption expenditures price index rose 0.1% during the month and 3.8% from a year earlier.",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "document_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "source_type": "Statistical release",
+      "tags": [
+        "consumer spending",
+        "personal income",
+        "inflation"
+      ]
+    },
+    {
+      "id": "epa-tsca-chemical-risk-evaluation-framework-2026",
+      "category": "law",
+      "title": "EPA revises the framework for evaluating risks from chemicals already in commerce",
+      "publisher": "U.S. Environmental Protection Agency",
+      "published": "2026-12-22",
+      "geography": "United States",
+      "authors": "U.S. Environmental Protection Agency",
+      "summary": "The Environmental Protection Agency issued a final rule changing how it scopes chemical risk evaluations and makes unreasonable-risk determinations under the Toxic Substances Control Act. It revises provisions governing which uses and exposure pathways an evaluation covers, how evaluation documents can be revised, and what manufacturers must submit when requesting an evaluation. The procedural rule took effect December 23 and governs evaluations of existing chemicals.",
+      "source_url": "https://www.epa.gov/newsreleases/epa-finalizes-amended-framework-rule-tsca-chemical-risk-evaluations",
+      "document_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26197.pdf",
+      "source_type": "Final rule",
+      "tags": [
+        "chemical regulation",
+        "risk evaluation",
+        "Toxic Substances Control Act"
+      ]
+    },
+    {
+      "id": "interior-offshore-decommissioning-assurance-2026",
+      "category": "law",
+      "title": "Interior revises financial assurances for offshore decommissioning",
+      "publisher": "U.S. Department of the Interior",
+      "published": "2026-12-22",
+      "geography": "U.S. Outer Continental Shelf",
+      "authors": "Bureau of Ocean Energy Management",
+      "summary": "The Interior Department’s final rule changes when offshore leaseholders and grant holders must provide extra financial assurance for obligations such as decommissioning. It allows the government to consider the financial strength of jointly liable predecessor lessees and changes the cost estimate used to set supplemental assurance from the 70th to the 50th percentile. It also removes the appeal-bond requirement for obtaining a stay during an administrative appeal.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations",
+      "document_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26136.pdf",
+      "source_type": "Final rule",
+      "tags": [
+        "offshore leases",
+        "decommissioning",
+        "financial assurance"
+      ]
+    },
+    {
+      "id": "gao-investor-backed-child-care-capacity-2026",
+      "category": "government",
+      "title": "Eight investor-backed child care chains reported 765,000-plus slots in 2025",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-22",
+      "geography": "United States",
+      "authors": "U.S. Government Accountability Office",
+      "summary": "The Government Accountability Office compared the growth and locations of large child care providers and interviewed parents, providers, and other stakeholders. Eight of the ten largest programs were publicly traded or private-equity owned. Their estimated combined capacity exceeded 765,000 slots at more than 5,200 centers in 2025, about 22% more slots than in 2016. Their centers tended to be in higher-income, more urban neighborhoods than their surrounding areas.",
+      "source_url": "https://www.gao.gov/products/gao-27-108109",
+      "document_url": "https://www.gao.gov/assets/gao-27-108109.pdf",
+      "source_type": "Government report",
+      "tags": [
+        "child care",
+        "private equity",
+        "provider capacity"
+      ]
+    },
+    {
+      "id": "gao-tribal-housing-program-reach-2026",
+      "category": "government",
+      "title": "The largest tribal housing grant lost about half its purchasing power over 20 years",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-22",
+      "geography": "United States",
+      "authors": "U.S. Government Accountability Office",
+      "summary": "The Government Accountability Office inventoried 31 federal housing programs targeted to Tribes, tribal citizens, or Native Hawaiians and examined how often the programs were used. The Indian Housing Block Grant’s purchasing power fell roughly by half between fiscal years 2005 and 2025 as housing costs outpaced funding. About 43% of Tribes eligible for that block grant received no funding from the other federal construction grant programs the report examined.",
+      "source_url": "https://www.gao.gov/products/gao-27-108001",
+      "document_url": "https://www.gao.gov/assets/gao-27-108001.pdf",
+      "source_type": "Government report",
+      "tags": [
+        "tribal housing",
+        "federal grants",
+        "housing costs"
+      ]
+    },
+    {
+      "id": "ny-ag-attending-home-care-wage-restitution-2026",
+      "category": "law",
+      "title": "New York settlement requires $2.1 million in restitution for home care aides",
+      "publisher": "Office of the New York Attorney General",
+      "published": "2026-12-22",
+      "geography": "New York",
+      "authors": "Office of the New York Attorney General",
+      "summary": "New York’s attorney general announced an agreement requiring Attending Home Care Services to pay $2.1 million in wage restitution. The office investigated compensation paid to aides performing Medicaid-reimbursed work between March 2012 and December 2019. It found that money intended to provide benefits was used in an insurance arrangement that distributed proceeds to people connected to the company. The settlement directs restitution to eligible current and former aides.",
+      "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-4-million-home-health-agency-underpaying-aides",
+      "document_url": "https://ag.ny.gov/sites/default/files/settlements-agreements/attending-home-care-services-llc-assurance-of-discontinuance-2026.pdf",
+      "source_type": "Settlement agreement",
+      "tags": [
+        "home care",
+        "wage parity",
+        "Medicaid",
+        "New York"
+      ]
+    },
+    {
+      "id": "hhs-oig-transplant-organ-billing-2026",
+      "category": "government",
+      "title": "A Medicare audit found compliant billing for four sampled organ transfers between hospitals",
+      "publisher": "HHS Office of Inspector General",
+      "published": "2026-12-22",
+      "geography": "United States",
+      "authors": "HHS Office of Inspector General",
+      "summary": "The inspector general randomly sampled 180 Medicare-usable organs from hospital cost-reporting periods ending in 2017 through 2022. All four transfers between transplant hospitals in the sample met Medicare billing guidance. For another 82 organs, hospitals billed procurement organizations at negotiated rates for services related to deceased donors. Medicare guidance at the time addressed that practice for donor hospitals. Later regulations expressly permitted it for transplant hospitals.",
+      "source_url": "https://www.oig.hhs.gov/reports/all/2026/transplant-hospitals-billed-other-transplant-hospitals-for-organs-in-accordance-with-medicare-guidance/",
+      "document_url": "https://oig.hhs.gov/documents/audit/12031/OAS-25-07-123.pdf",
+      "source_type": "Audit report",
+      "tags": [
+        "Medicare",
+        "transplants",
+        "hospital billing"
+      ]
+    },
+    {
+      "id": "gao-medicare-fee-schedule-budget-neutrality-2026",
+      "category": "government",
+      "title": "Medicare fee-schedule adjustments left growth in service use and intensity outside the spending calculation",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-21",
+      "geography": "United States",
+      "authors": "U.S. Government Accountability Office",
+      "summary": "The Government Accountability Office compared projected and actual use for 881 services added to Medicare’s Physician Fee Schedule from 2013 through 2024. Estimates were above actual use for about half and below it for the rest. Estimated spending on the added services totaled about $11 billion against about $9 billion in actual spending. The statutory budget-neutrality adjustment covers changes to payment rates and leaves changes in service volume and intensity outside its calculation.",
+      "source_url": "https://www.gao.gov/products/gao-27-109030",
+      "document_url": "https://www.gao.gov/assets/gao-27-109030.pdf",
+      "source_type": "Government report",
+      "tags": [
+        "Medicare",
+        "physician payments",
+        "budget neutrality"
+      ]
+    },
+    {
+      "id": "bea-current-account-q3-2026",
+      "category": "economy",
+      "title": "The U.S. current-account deficit widened to $361.4 billion in the third quarter",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "published": "2026-12-18",
+      "geography": "United States",
+      "authors": "U.S. Bureau of Economic Analysis",
+      "summary": "The Bureau of Economic Analysis reported that the U.S. current-account deficit widened by $101.4 billion in the third quarter of 2026, mainly because the deficit in goods trade grew. The gap reached 4.4% of gross domestic product, up from 3.2% in the revised second quarter. Receipts from foreign residents declined by $9.6 billion, while payments to foreign residents rose by $91.9 billion.",
+      "source_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "document_url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "source_type": "Statistical release",
+      "tags": [
+        "current account",
+        "trade",
+        "international transactions"
+      ]
+    },
+    {
+      "id": "sec-regulation-nms-order-protection-rescission-2026",
+      "category": "law",
+      "title": "SEC rescinds two rules governing how stock orders and quotes interact across exchanges",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "published": "2026-12-18",
+      "geography": "United States",
+      "authors": "U.S. Securities and Exchange Commission",
+      "summary": "The Securities and Exchange Commission adopted a final rule removing two requirements for national market system stocks. Rule 611 restricted trading at a worse price than protected quotations on other venues. Rule 610(e) addressed quotes that matched or crossed a protected quote on the other side of the market. The amendments also revise definitions used for national best bids and offers. They take effect June 21, 2027.",
+      "source_url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-20",
+      "document_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26206.pdf",
+      "source_type": "Final rule",
+      "tags": [
+        "stock markets",
+        "order execution",
+        "Regulation NMS"
+      ]
+    },
+    {
+      "id": "gao-fema-disaster-assistance-loan-prerequisite-2026",
+      "category": "government",
+      "title": "After FEMA dropped a loan prerequisite, fewer survivors applied for disaster loans",
+      "publisher": "U.S. Government Accountability Office",
+      "published": "2026-12-18",
+      "geography": "United States",
+      "authors": "U.S. Government Accountability Office",
+      "summary": "The Government Accountability Office compared 31 disasters before and 45 after FEMA stopped requiring some survivors to apply for a Small Business Administration loan before receiving certain grants. Applications fell from about 15 to seven per 100 FEMA assistance registrations. The median loan approval rate rose 17 percentage points, and survivors applied sooner after a disaster declaration. The comparison uses registrations as a measure of how many households were affected.",
+      "source_url": "https://www.gao.gov/products/gao-27-107916",
+      "document_url": "https://www.gao.gov/assets/gao-27-107916.pdf",
+      "source_type": "Government report",
+      "tags": [
+        "disaster assistance",
+        "FEMA",
+        "disaster loans"
+      ]
+    },
+    {
+      "id": "nycoa-plumbers-union-standing-dept-buildings-2026",
+      "category": "law",
+      "title": "New York’s highest court held a plumbers’ union lacked standing to compel enforcement of welding rules",
+      "publisher": "New York State Court of Appeals",
+      "published": "2026-12-17",
+      "geography": "New York City",
+      "authors": "Judge Madeline Singas",
+      "summary": "Plumbers Local Union No. 1 sought to compel New York City’s Department of Buildings to enforce qualification requirements for gas-pipe welders. The Court of Appeals affirmed dismissal for lack of standing. It held that the asserted injuries were too speculative, fell outside the interests the law protects, or did not tangibly affect the union. The decision concerns who may pursue enforcement in court under the circumstances of this case.",
+      "source_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07480.shtml",
+      "document_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07480.shtml",
+      "source_type": "Court opinion",
+      "tags": [
+        "standing",
+        "building codes",
+        "New York City"
+      ]
+    },
+    {
+      "id": "mmwr-nyc-hepatitis-c-clinic-outbreak-2026",
+      "category": "science",
+      "title": "A New York City clinic investigation linked hepatitis C infections to suspected drug diversion",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-12-17",
+      "geography": "New York City",
+      "authors": "Roisin McElroy et al.",
+      "summary": "Health departments investigating hepatitis C at a New York City surgery center matched clinic records to surveillance registries and reviewed patient charts. They identified 26 new infections in the initial investigation, and 22 patients had undergone procedures involving a provider who had been reported for suspected injectable-drug diversion. Sequencing found nearly indistinguishable strains among 17 isolates, supporting a shared source. Investigators considered transmission from the provider likely.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a1.htm",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a1.htm",
+      "source_type": "Outbreak investigation",
+      "tags": [
+        "hepatitis C",
+        "health care",
+        "New York City"
+      ]
+    },
+    {
+      "id": "mmwr-valley-fever-solar-construction-2026",
+      "category": "science",
+      "title": "Valley fever outbreak at a California solar site hospitalized five workers",
+      "publisher": "Centers for Disease Control and Prevention",
+      "published": "2026-12-17",
+      "geography": "California",
+      "authors": "Naomi López Caraballo et al.",
+      "summary": "California health officials investigated a Valley fever outbreak at a solar farm under construction from August 2024 through April 2025. Laboratory results confirmed seven cases. Interviews and surveys identified six additional workers with compatible symptoms who had not been tested. Five workers were hospitalized and one died. A site visit and interviews identified gaps in worker training, dust suppression, and respiratory protection at the site.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a2.htm",
+      "document_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a2.htm",
+      "source_type": "Outbreak investigation",
+      "tags": [
+        "Valley fever",
+        "occupational health",
+        "solar construction"
+      ]
+    },
+    {
+      "id": "fed-bank-term-funding-liquidity-safeguards-2026",
+      "category": "economy",
+      "title": "Banks with greater access to emergency lending accumulated fewer liquidity buffers",
+      "publisher": "Federal Reserve Board",
+      "published": "2026-12-16",
+      "geography": "United States",
+      "authors": "John Kandrac and Bernd Schlusche",
+      "summary": "The authors examine how banks responded to the Federal Reserve’s Bank Term Funding Program after the March 2023 banking turmoil. Using differences in access to the facility and an instrumental-variable design, they find that banks with greater access accumulated fewer liquid assets and were less likely to diversify funding. Banks that relied more on the program were also less likely to pledge additional discount-window collateral or conduct test borrowings.",
+      "source_url": "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
+      "document_url": "https://www.federalreserve.gov/econres/feds/files/2026078pap.pdf",
+      "source_type": "Staff working paper",
+      "tags": [
+        "bank liquidity",
+        "emergency lending",
+        "discount window"
+      ]
+    },
+    {
+      "id": "nature-comms-younger-dryas-ice-core-2026",
+      "category": "science",
+      "title": "Greenland ice cores place a tropical eruption just before Younger Dryas cooling",
+      "publisher": "Nature Communications",
+      "published": "2026-12-16",
+      "geography": "Greenland and North Atlantic",
+      "authors": "Seokhyun Ro et al.",
+      "summary": "The authors used Greenland ice-core chemistry and isotope measurements to examine what preceded cooling at the start of the Younger Dryas. Their chronology puts a major tropical eruption about 12,917 years before 2000 and a sharp drop in an oxygen-isotope measure within roughly four years. Other tracers are consistent with expanding North Atlantic sea ice. The cores show no signal from the Laacher See eruption or a meteoric impact near the onset.",
+      "source_url": "https://www.nature.com/articles/s41467-026-79916-5",
+      "document_url": "https://europepmc.org/articles/PMC13877919",
+      "source_type": "Research article",
+      "tags": [
+        "Younger Dryas",
+        "ice cores",
+        "volcanism"
+      ]
+    },
+    {
+      "id": "nber-teacher-facing-ai-achievement-2026",
+      "category": "economy",
+      "title": "District adoption of teacher-facing AI was followed by higher test scores",
+      "publisher": "National Bureau of Economic Research",
+      "published": "2026-12-14",
+      "geography": "United States",
+      "authors": "Christopher Campos, Eric Chyn, Ryan Lee, and John Singleton",
+      "summary": "The authors linked school-district procurement records to school achievement data and compared districts that adopted teacher-facing artificial intelligence platforms at different times. Estimated gains in mathematics and English language arts reached 0.066 standard deviations two years after adoption, with larger estimates in middle school. Platform records showed teachers used the tools to adapt instructional materials, and principals in adopting districts reported more differentiated or small-group instruction.",
+      "source_url": "https://www.nber.org/papers/w36146",
+      "document_url": "https://bfi.uchicago.edu/wp-content/uploads/2026/12/BFI_WP_2026-159-1.pdf",
+      "source_type": "Working paper",
+      "tags": [
+        "education",
+        "artificial intelligence",
+        "student achievement"
+      ]
+    },
+    {
+      "id": "nber-public-paid-leave-employer-benefits-2026",
+      "category": "economy",
+      "title": "Public paid-leave programs coincided with cuts to several employer-provided benefits",
+      "publisher": "National Bureau of Economic Research",
+      "published": "2026-12-14",
+      "geography": "United States",
+      "authors": "Johanna Catherine Maclean, Stefan Pichler, and Nicolas R. Ziebarth",
+      "summary": "The authors used job-level National Compensation Survey data from 2009 through 2023 to compare changes around the start of paid family and medical leave benefits in four U.S. jurisdictions. They estimate that the share of jobs offering employer-paid family leave fell 4.7 percentage points from a pre-reform level of 15.6%. Paid personal leave and paid vacation also declined. Employers cut little disability coverage, and most of the reductions came from medium-sized firms.",
+      "source_url": "https://www.nber.org/papers/w36115",
+      "document_url": "https://www.nber.org/system/files/working_papers/w36115/w36115.pdf",
+      "source_type": "Working paper",
+      "tags": [
+        "paid leave",
+        "employee benefits",
+        "labor policy"
+      ]
+    }
+  ]
+}
